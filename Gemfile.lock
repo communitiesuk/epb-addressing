@@ -40,7 +40,7 @@ GEM
       irb (~> 1.10)
       reline (>= 0.3.8)
     diff-lcs (1.6.2)
-    drb (2.2.3)
+    drb (2.3.0)
     epb-auth-tools (1.2.1)
       jwt (~> 3.2.0)
       oauth2 (>= 1.4, < 3.0)
