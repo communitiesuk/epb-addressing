@@ -22,5 +22,5 @@ group :test do
   gem "rspec"
   gem "rubocop-govuk", "~> 6.0", require: false
   gem "rubocop-performance", "~> 1.27", require: false
-  gem "simplecov", "~>1.3.2"
+  gem "simplecov", "~>1.3.3"
 end
