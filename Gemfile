@@ -3,7 +3,7 @@ ruby "4.0.10"
 source "https://rubygems.org"
 
 gem "activerecord", "~> 8.1.4"
-gem "csv", "~> 3.3"
+gem "csv", "~> 3.4"
 gem "epb-auth-tools", "~> 1.2.1"
 gem "json-schema", "~> 6.2"
 gem "pg", "~> 1.7"
@@ -22,5 +22,5 @@ group :test do
   gem "rspec"
   gem "rubocop-govuk", "~> 6.0", require: false
   gem "rubocop-performance", "~> 1.27", require: false
-  gem "simplecov", "~>1.3.2"
+  gem "simplecov", "~>1.3.3"
 end
