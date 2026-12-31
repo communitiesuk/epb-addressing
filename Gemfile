@@ -13,7 +13,7 @@ gem "rake", "~> 13.4"
 gem "sentry-ruby", "~> 7.3"
 gem "sinatra"
 gem "sinatra-activerecord", "~> 2.0.28"
-gem "zeitwerk", "~> 2.8.3"
+gem "zeitwerk", "~> 2.8.4"
 
 group :test do
   gem "database_cleaner-active_record", "~> 2.1"
@@ -22,5 +22,5 @@ group :test do
   gem "rspec"
   gem "rubocop-govuk", "~> 6.0", require: false
   gem "rubocop-performance", "~> 1.27", require: false
-  gem "simplecov", "~>1.3.3"
+  gem "simplecov", "~>1.4.0"
 end
